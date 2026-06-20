@@ -2,7 +2,7 @@
 
 🔍 SQA Engineer with 4+ years of experience in **API Testing & Test Automation**
 🛠️ Currently exploring **Playwright** | Working toward **ISTQB CTAL-TAE**
-🌍 Open to QA / Automation roles — Saudi Arabia 🇸🇦 & UK 🇬🇧
+🌍 Open to QA / Automation roles — Saudi Arabia 🇸🇦 & UK 🇬🇧 & Germany 🇩🇪
 
 ---
 
