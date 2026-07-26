@@ -31,7 +31,8 @@
 
 ### 📊 GitHub Stats
 
-![Lyba's GitHub Stats](https://github-readme-stats.vercel.app/api?username=LybaFatimaNasir&show_icons=true&theme=dark&hide_border=true)
+![Lyba's GitHub Stats](https://github-readme-stats-pi-bay-6az8hfwdkw.vercel.app/api?username=LybaFatimaNasir&show_icons=true&theme=dark&hide_border=true)
+
 
 ---
 
