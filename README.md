@@ -1,6 +1,6 @@
 # Hi, I'm Lyba Fatima 👋
 
-**Software QA Engineer · 4+ years · Sahiwal, Pakistan**
+**Software QA Engineer · 4+ years · Remote**
 
 I test business-critical software, from Salesforce CRM integrations to enterprise fintech and contract-management (CLM) applications. Now I'm building my automation skills in public with **Playwright + TypeScript**.
 
