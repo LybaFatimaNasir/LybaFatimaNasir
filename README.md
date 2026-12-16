@@ -1,42 +1,62 @@
 # Hi, I'm Lyba Fatima 👋
 
-🔍 SQA Engineer with 4+ years of experience in **API Testing & Test Automation**
-🛠️ Currently exploring **Playwright** | Working toward **ISTQB CTAL-TAE**
-🌍 Open to QA / Automation roles — Saudi Arabia 🇸🇦 & UK 🇬🇧 & Germany 🇩🇪
+**Software QA Engineer · 4+ years · Sahiwal, Pakistan**
+
+I test business-critical software, from Salesforce CRM integrations to enterprise fintech and contract-management (CLM) applications. Now I'm building my automation skills in public with **Playwright + TypeScript**.
+
+🌍 Open to QA / test automation roles with relocation: Saudi Arabia 🇸🇦 · UK 🇬🇧 · Germany 🇩🇪
 
 ---
 
-### 🧰 Core Stack & Tools
+### 🔎 What I do
 
-![Postman](https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Bruno](https://img.shields.io/badge/BRUNO-000000?style=for-the-badge&logoColor=white)
-![Jenkins](https://img.shields.io/badge/JENKINS-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/AZURE%20DEVOPS-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+- **API testing** with Postman and Bruno
+- **Integration testing** of Salesforce CRM workflows
+- **Defect tracking and retesting** in JIRA and Azure DevOps, including client-reported issues
+- **Data checks** with SQL
+
+### 🧰 Tools
+
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Bruno](https://img.shields.io/badge/Bruno-000000?style=for-the-badge&logo=bruno&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Salesforce](https://img.shields.io/badge/SALESFORCE-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
-
-### 🎯 Currently Learning
-
-![Playwright](https://img.shields.io/badge/PLAYWRIGHT-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
 
 ---
 
-### 📜 Certifications
+### 📂 Featured work
 
-🏅 **ISTQB CTFL** (Certified Tester Foundation Level) — issued via PSTB
-📘 **ISTQB CTAL-TAE** (Certified Tester Advanced Level – Test Automation Engineer) — *in progress*
+| Project | What it is |
+| --- | --- |
+| [playwright-qa-portfolio](https://github.com/LybaFatimaNasir/playwright-qa-portfolio) | Playwright tests against SauceDemo, with fixtures and GitHub Actions CI |
+| [api-testing-mastery](https://github.com/LybaFatimaNasir/api-testing-mastery) | REST API testing lab with Bruno and Postman suites, OpenAPI docs and CI |
+| [istqb-ctal-tae-notes](https://github.com/LybaFatimaNasir/istqb-ctal-tae-notes) | My chapter-by-chapter CTAL-TAE study notes |
+
+### 🌱 Currently learning
+
+- Playwright + TypeScript: Page Object Model and API tests
+- AI-assisted testing with Claude Code and MCP
+
+### 📜 Certifications and education
+
+- 🏅 **ISTQB CTFL v4.0**, Certified Tester Foundation Level
+- 📘 **ISTQB CTAL-TAE**, Test Automation Engineer (*in progress*)
+- 🎓 **BSc Computer Science**, UET Lahore (2018–2022)
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub stats
 
-[![Lyba's GitHub Stats](https://github-readme-stats-pi-bay-6az8hfwdkw.vercel.app/api?username=LybaFatimaNasir&show_icons=true&theme=dark&hide_border=true)](https://github-readme-stats-pi-bay-6az8hfwdkw.vercel.app/api?username=LybaFatimaNasir&show_icons=true&theme=dark&hide_border=true)
-
+![Lyba's GitHub stats](https://github-readme-stats-pi-bay-6az8hfwdkw.vercel.app/api?username=LybaFatimaNasir&show_icons=true&theme=dark&hide_border=true&hide_rank=true)
 
 ---
 
-### 📫 Let's Connect
+### 📫 Let's connect
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lyba-fatima-nasir?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lyba-fatima-nasir)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://lybafatimanasir.github.io/myPersonnalSite/)
